@@ -1,0 +1,352 @@
+﻿.
+|- __pycache__
+|  `- main.cpython-312.pyc
+|- app
+|  |- __pycache__
+|  |  `- __init__.cpython-312.pyc
+|  |- config
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  `- settings.cpython-312.pyc
+|  |  |- __init__.py
+|  |  |- app_settings.json
+|  |  |- semantic_rules.json
+|  |  `- settings.py
+|  |- db
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  |- database.cpython-312.pyc
+|  |  |  `- schema.cpython-312.pyc
+|  |  |- __init__.py
+|  |  |- database.py
+|  |  `- schema.py
+|  |- models
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  `- state.cpython-312.pyc
+|  |  |- __init__.py
+|  |  `- state.py
+|  |- services
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  |- planner_service.cpython-312.pyc
+|  |  |  |- project_service.cpython-312.pyc
+|  |  |  |- semantic_parser_service.cpython-312.pyc
+|  |  |  `- task_service.cpython-312.pyc
+|  |  |- __init__.py
+|  |  |- planner_service.py
+|  |  |- project_service.py
+|  |  |- semantic_parser_service.py
+|  |  `- task_service.py
+|  |- ui
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  `- main_window.cpython-312.pyc
+|  |  |- pages
+|  |  |  |- __pycache__
+|  |  |  |  |- __init__.cpython-312.pyc
+|  |  |  |  |- generate_page.cpython-312.pyc
+|  |  |  |  |- home_page.cpython-312.pyc
+|  |  |  |  |- parse_result_page.cpython-312.pyc
+|  |  |  |  |- result_page.cpython-312.pyc
+|  |  |  |  |- rule_config_page.cpython-312.pyc
+|  |  |  |  |- system_settings_page.cpython-312.pyc
+|  |  |  |  `- task_input_page.cpython-312.pyc
+|  |  |  |- __init__.py
+|  |  |  |- generate_page.py
+|  |  |  |- home_page.py
+|  |  |  |- parse_result_page.py
+|  |  |  |- result_page.py
+|  |  |  |- rule_config_page.py
+|  |  |  |- system_settings_page.py
+|  |  |  `- task_input_page.py
+|  |  |- __init__.py
+|  |  `- main_window.py
+|  |- utils
+|  |  |- __pycache__
+|  |  |  |- __init__.cpython-312.pyc
+|  |  |  |- field_text_mapper.cpython-312.pyc
+|  |  |  |- logger.cpython-312.pyc
+|  |  |  `- validators.cpython-312.pyc
+|  |  |- __init__.py
+|  |  |- field_text_mapper.py
+|  |  |- logger.py
+|  |  `- validators.py
+|  `- __init__.py
+|- build
+|  `- SemanticTaskPlanner
+|     |- localpycs
+|     |  |- pyimod01_archive.pyc
+|     |  |- pyimod02_importers.pyc
+|     |  |- pyimod03_ctypes.pyc
+|     |  |- pyimod04_pywin32.pyc
+|     |  `- struct.pyc
+|     |- Analysis-00.toc
+|     |- base_library.zip
+|     |- COLLECT-00.toc
+|     |- EXE-00.toc
+|     |- PKG-00.toc
+|     |- PYZ-00.pyz
+|     |- PYZ-00.toc
+|     |- SemanticTaskPlanner.exe
+|     |- SemanticTaskPlanner.pkg
+|     |- warn-SemanticTaskPlanner.txt
+|     `- xref-SemanticTaskPlanner.html
+|- data
+|  `- semantic_task_planner.db
+|- dist
+|  `- SemanticTaskPlanner
+|     |- _internal
+|     |  |- app
+|     |  |  `- config
+|     |  |     |- app_settings.json
+|     |  |     `- semantic_rules.json
+|     |  |- data
+|     |  |  `- semantic_task_planner.db
+|     |  |- logs
+|     |  |  `- app.log
+|     |  |- PySide6
+|     |  |  |- plugins
+|     |  |  |  |- generic
+|     |  |  |  |  `- qtuiotouchplugin.dll
+|     |  |  |  |- iconengines
+|     |  |  |  |  `- qsvgicon.dll
+|     |  |  |  |- imageformats
+|     |  |  |  |  |- qgif.dll
+|     |  |  |  |  |- qicns.dll
+|     |  |  |  |  |- qico.dll
+|     |  |  |  |  |- qjpeg.dll
+|     |  |  |  |  |- qpdf.dll
+|     |  |  |  |  |- qsvg.dll
+|     |  |  |  |  |- qtga.dll
+|     |  |  |  |  |- qtiff.dll
+|     |  |  |  |  |- qwbmp.dll
+|     |  |  |  |  `- qwebp.dll
+|     |  |  |  |- networkinformation
+|     |  |  |  |  `- qnetworklistmanager.dll
+|     |  |  |  |- platforminputcontexts
+|     |  |  |  |  `- qtvirtualkeyboardplugin.dll
+|     |  |  |  |- platforms
+|     |  |  |  |  |- qdirect2d.dll
+|     |  |  |  |  |- qminimal.dll
+|     |  |  |  |  |- qoffscreen.dll
+|     |  |  |  |  `- qwindows.dll
+|     |  |  |  |- styles
+|     |  |  |  |  `- qmodernwindowsstyle.dll
+|     |  |  |  `- tls
+|     |  |  |     |- qcertonlybackend.dll
+|     |  |  |     |- qopensslbackend.dll
+|     |  |  |     `- qschannelbackend.dll
+|     |  |  |- translations
+|     |  |  |  |- qt_ar.qm
+|     |  |  |  |- qt_bg.qm
+|     |  |  |  |- qt_ca.qm
+|     |  |  |  |- qt_cs.qm
+|     |  |  |  |- qt_da.qm
+|     |  |  |  |- qt_de.qm
+|     |  |  |  |- qt_en.qm
+|     |  |  |  |- qt_es.qm
+|     |  |  |  |- qt_fa.qm
+|     |  |  |  |- qt_fi.qm
+|     |  |  |  |- qt_fr.qm
+|     |  |  |  |- qt_gd.qm
+|     |  |  |  |- qt_gl.qm
+|     |  |  |  |- qt_he.qm
+|     |  |  |  |- qt_help_ar.qm
+|     |  |  |  |- qt_help_bg.qm
+|     |  |  |  |- qt_help_ca.qm
+|     |  |  |  |- qt_help_cs.qm
+|     |  |  |  |- qt_help_da.qm
+|     |  |  |  |- qt_help_de.qm
+|     |  |  |  |- qt_help_en.qm
+|     |  |  |  |- qt_help_es.qm
+|     |  |  |  |- qt_help_fr.qm
+|     |  |  |  |- qt_help_gl.qm
+|     |  |  |  |- qt_help_hr.qm
+|     |  |  |  |- qt_help_hu.qm
+|     |  |  |  |- qt_help_it.qm
+|     |  |  |  |- qt_help_ja.qm
+|     |  |  |  |- qt_help_ka.qm
+|     |  |  |  |- qt_help_ko.qm
+|     |  |  |  |- qt_help_nl.qm
+|     |  |  |  |- qt_help_nn.qm
+|     |  |  |  |- qt_help_pl.qm
+|     |  |  |  |- qt_help_pt_BR.qm
+|     |  |  |  |- qt_help_ru.qm
+|     |  |  |  |- qt_help_sk.qm
+|     |  |  |  |- qt_help_sl.qm
+|     |  |  |  |- qt_help_sv.qm
+|     |  |  |  |- qt_help_tr.qm
+|     |  |  |  |- qt_help_uk.qm
+|     |  |  |  |- qt_help_zh_CN.qm
+|     |  |  |  |- qt_help_zh_TW.qm
+|     |  |  |  |- qt_hr.qm
+|     |  |  |  |- qt_hu.qm
+|     |  |  |  |- qt_it.qm
+|     |  |  |  |- qt_ja.qm
+|     |  |  |  |- qt_ka.qm
+|     |  |  |  |- qt_ko.qm
+|     |  |  |  |- qt_lg.qm
+|     |  |  |  |- qt_lt.qm
+|     |  |  |  |- qt_lv.qm
+|     |  |  |  |- qt_nl.qm
+|     |  |  |  |- qt_nn.qm
+|     |  |  |  |- qt_pl.qm
+|     |  |  |  |- qt_pt_BR.qm
+|     |  |  |  |- qt_pt_PT.qm
+|     |  |  |  |- qt_ru.qm
+|     |  |  |  |- qt_sk.qm
+|     |  |  |  |- qt_sl.qm
+|     |  |  |  |- qt_sv.qm
+|     |  |  |  |- qt_tr.qm
+|     |  |  |  |- qt_uk.qm
+|     |  |  |  |- qt_zh_CN.qm
+|     |  |  |  |- qt_zh_TW.qm
+|     |  |  |  |- qtbase_ar.qm
+|     |  |  |  |- qtbase_bg.qm
+|     |  |  |  |- qtbase_ca.qm
+|     |  |  |  |- qtbase_cs.qm
+|     |  |  |  |- qtbase_da.qm
+|     |  |  |  |- qtbase_de.qm
+|     |  |  |  |- qtbase_en.qm
+|     |  |  |  |- qtbase_es.qm
+|     |  |  |  |- qtbase_fa.qm
+|     |  |  |  |- qtbase_fi.qm
+|     |  |  |  |- qtbase_fr.qm
+|     |  |  |  |- qtbase_gd.qm
+|     |  |  |  |- qtbase_he.qm
+|     |  |  |  |- qtbase_hr.qm
+|     |  |  |  |- qtbase_hu.qm
+|     |  |  |  |- qtbase_it.qm
+|     |  |  |  |- qtbase_ja.qm
+|     |  |  |  |- qtbase_ka.qm
+|     |  |  |  |- qtbase_ko.qm
+|     |  |  |  |- qtbase_lg.qm
+|     |  |  |  |- qtbase_lv.qm
+|     |  |  |  |- qtbase_nl.qm
+|     |  |  |  |- qtbase_nn.qm
+|     |  |  |  |- qtbase_pl.qm
+|     |  |  |  |- qtbase_pt_BR.qm
+|     |  |  |  |- qtbase_ru.qm
+|     |  |  |  |- qtbase_sk.qm
+|     |  |  |  |- qtbase_sv.qm
+|     |  |  |  |- qtbase_tr.qm
+|     |  |  |  |- qtbase_uk.qm
+|     |  |  |  |- qtbase_zh_CN.qm
+|     |  |  |  `- qtbase_zh_TW.qm
+|     |  |  |- MSVCP140.dll
+|     |  |  |- MSVCP140_1.dll
+|     |  |  |- MSVCP140_2.dll
+|     |  |  |- opengl32sw.dll
+|     |  |  |- pyside6.abi3.dll
+|     |  |  |- Qt6Core.dll
+|     |  |  |- Qt6Gui.dll
+|     |  |  |- Qt6Network.dll
+|     |  |  |- Qt6OpenGL.dll
+|     |  |  |- Qt6Pdf.dll
+|     |  |  |- Qt6Qml.dll
+|     |  |  |- Qt6QmlMeta.dll
+|     |  |  |- Qt6QmlModels.dll
+|     |  |  |- Qt6QmlWorkerScript.dll
+|     |  |  |- Qt6Quick.dll
+|     |  |  |- Qt6Svg.dll
+|     |  |  |- Qt6VirtualKeyboard.dll
+|     |  |  |- Qt6Widgets.dll
+|     |  |  |- QtCore.pyd
+|     |  |  |- QtGui.pyd
+|     |  |  |- QtNetwork.pyd
+|     |  |  |- QtWidgets.pyd
+|     |  |  |- VCRUNTIME140.dll
+|     |  |  `- VCRUNTIME140_1.dll
+|     |  |- reports
+|     |  |  `- test_20260414_105404.txt
+|     |  |- shiboken6
+|     |  |  |- MSVCP140.dll
+|     |  |  |- Shiboken.pyd
+|     |  |  |- shiboken6.abi3.dll
+|     |  |  |- VCRUNTIME140.dll
+|     |  |  `- VCRUNTIME140_1.dll
+|     |  |- _bz2.pyd
+|     |  |- _decimal.pyd
+|     |  |- _hashlib.pyd
+|     |  |- _lzma.pyd
+|     |  |- _socket.pyd
+|     |  |- _sqlite3.pyd
+|     |  |- api-ms-win-core-console-l1-1-0.dll
+|     |  |- api-ms-win-core-datetime-l1-1-0.dll
+|     |  |- api-ms-win-core-debug-l1-1-0.dll
+|     |  |- api-ms-win-core-errorhandling-l1-1-0.dll
+|     |  |- api-ms-win-core-fibers-l1-1-0.dll
+|     |  |- api-ms-win-core-fibers-l1-1-1.dll
+|     |  |- api-ms-win-core-file-l1-1-0.dll
+|     |  |- api-ms-win-core-file-l1-2-0.dll
+|     |  |- api-ms-win-core-file-l2-1-0.dll
+|     |  |- api-ms-win-core-handle-l1-1-0.dll
+|     |  |- api-ms-win-core-heap-l1-1-0.dll
+|     |  |- api-ms-win-core-interlocked-l1-1-0.dll
+|     |  |- api-ms-win-core-libraryloader-l1-1-0.dll
+|     |  |- api-ms-win-core-localization-l1-2-0.dll
+|     |  |- api-ms-win-core-memory-l1-1-0.dll
+|     |  |- api-ms-win-core-namedpipe-l1-1-0.dll
+|     |  |- api-ms-win-core-processenvironment-l1-1-0.dll
+|     |  |- api-ms-win-core-processthreads-l1-1-0.dll
+|     |  |- api-ms-win-core-processthreads-l1-1-1.dll
+|     |  |- api-ms-win-core-profile-l1-1-0.dll
+|     |  |- api-ms-win-core-rtlsupport-l1-1-0.dll
+|     |  |- api-ms-win-core-string-l1-1-0.dll
+|     |  |- api-ms-win-core-synch-l1-1-0.dll
+|     |  |- api-ms-win-core-synch-l1-2-0.dll
+|     |  |- api-ms-win-core-sysinfo-l1-1-0.dll
+|     |  |- api-ms-win-core-sysinfo-l1-2-0.dll
+|     |  |- api-ms-win-core-timezone-l1-1-0.dll
+|     |  |- api-ms-win-core-util-l1-1-0.dll
+|     |  |- api-ms-win-crt-conio-l1-1-0.dll
+|     |  |- api-ms-win-crt-convert-l1-1-0.dll
+|     |  |- api-ms-win-crt-environment-l1-1-0.dll
+|     |  |- api-ms-win-crt-filesystem-l1-1-0.dll
+|     |  |- api-ms-win-crt-heap-l1-1-0.dll
+|     |  |- api-ms-win-crt-locale-l1-1-0.dll
+|     |  |- api-ms-win-crt-math-l1-1-0.dll
+|     |  |- api-ms-win-crt-process-l1-1-0.dll
+|     |  |- api-ms-win-crt-runtime-l1-1-0.dll
+|     |  |- api-ms-win-crt-stdio-l1-1-0.dll
+|     |  |- api-ms-win-crt-string-l1-1-0.dll
+|     |  |- api-ms-win-crt-time-l1-1-0.dll
+|     |  |- api-ms-win-crt-utility-l1-1-0.dll
+|     |  |- base_library.zip
+|     |  |- libcrypto-3.dll
+|     |  |- libcrypto-3-x64.dll
+|     |  |- libssl-3-x64.dll
+|     |  |- python3.dll
+|     |  |- python312.dll
+|     |  |- select.pyd
+|     |  |- sqlite3.dll
+|     |  |- ucrtbase.dll
+|     |  |- unicodedata.pyd
+|     |  |- VCRUNTIME140.dll
+|     |  `- VCRUNTIME140_1.dll
+|     `- SemanticTaskPlanner.exe
+|- docs
+|  |- architecture.md
+|  |- database.md
+|  |- directory-tree.txt
+|  |- iteration-log.md
+|  `- project-baseline-v1.md
+|- logs
+|  `- app.log
+|- reports
+|  |- export-demo_20260414_000308.json
+|  |- export-demo_20260414_000308.txt
+|  |- pm-test-copy_20260414_000545.json
+|  |- pm-test-copy_20260414_001239.txt
+|  |- test_1_20260413_203210.txt
+|  |- test_20260413_203023.txt
+|  |- value-text-test_20260414_000919.json
+|  `- value-text-test_20260414_000919.txt
+|- CHANGELOG.md
+|- main.py
+|- README.md
+|- requirements.txt
+|- SemanticTaskPlanner.spec
+|- VERSION.md
+`- 语义任务规划助手_软件需求规格说明书_软著精简版_sqlite3离线版.docx

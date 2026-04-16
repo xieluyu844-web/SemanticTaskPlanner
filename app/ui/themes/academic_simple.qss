@@ -1,0 +1,231 @@
+/* Academic Simple Theme */
+
+QWidget {
+    background-color: #F3F5F7;
+    color: #1F2A37;
+    font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 13px;
+}
+
+QMainWindow#mainWindow {
+    background-color: #F3F5F7;
+}
+
+QWidget#mainRoot {
+    background-color: #F3F5F7;
+}
+
+QStackedWidget#contentStack {
+    background-color: #F3F5F7;
+}
+
+QListWidget#sideNav {
+    background-color: #E9EEF4;
+    border: 1px solid #C7D0DB;
+    outline: none;
+}
+
+QListWidget#sideNav::item {
+    padding: 8px 10px;
+    border-bottom: 1px solid #D7DEE7;
+    color: #223142;
+}
+
+QListWidget#sideNav::item:selected {
+    background-color: #D9E7F7;
+    color: #1A426A;
+}
+
+QListWidget#sideNav::item:hover {
+    background-color: #EDF3FA;
+}
+
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #C7D0DB;
+    margin-top: 10px;
+    padding: 12px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 8px;
+    padding: 0 4px;
+    color: #2F6FAE;
+    font-weight: 600;
+    background-color: #F3F5F7;
+}
+
+QFrame#resultCard,
+QFrame#chartPanel,
+QWidget#pageContainer {
+    background-color: #FFFFFF;
+    border: 1px solid #C7D0DB;
+}
+
+QLabel[role="sectionTitle"] {
+    color: #253649;
+    font-weight: 600;
+}
+
+QLabel[role="muted"] {
+    color: #5F6B7A;
+}
+
+QLabel[state="info"] {
+    color: #2F6FAE;
+}
+
+QLabel[state="success"] {
+    color: #2E7D4F;
+}
+
+QLabel[state="risk"] {
+    color: #C47A1B;
+}
+
+QLabel[state="danger"] {
+    color: #C0392B;
+}
+
+QLabel[state="draft"] {
+    color: #7A8594;
+}
+
+QLabel[state="muted"] {
+    color: #5F6B7A;
+}
+
+QLineEdit,
+QTextEdit,
+QPlainTextEdit,
+QComboBox,
+QListWidget,
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #C7D0DB;
+    border-radius: 2px;
+    padding: 6px;
+    selection-background-color: #D9E7F7;
+    selection-color: #1F2A37;
+}
+
+QLineEdit:focus,
+QTextEdit:focus,
+QPlainTextEdit:focus,
+QComboBox:focus,
+QListWidget:focus,
+QTableWidget:focus {
+    border: 1px solid #2F6FAE;
+}
+
+QHeaderView::section {
+    background-color: #E9EEF4;
+    color: #253649;
+    border: 1px solid #C7D0DB;
+    padding: 6px;
+    font-weight: 600;
+}
+
+QPushButton {
+    background-color: #E7ECF2;
+    color: #223142;
+    border: 1px solid #C7D0DB;
+    border-radius: 2px;
+    padding: 6px 12px;
+}
+
+QPushButton:hover {
+    background-color: #DCE5EF;
+}
+
+QPushButton:pressed {
+    background-color: #D0DCE9;
+}
+
+QPushButton:disabled {
+    background-color: #EEF2F6;
+    color: #8A97A5;
+    border-color: #D4DBE4;
+}
+
+QPushButton[buttonRole="primary"] {
+    background-color: #2F6FAE;
+    color: #FFFFFF;
+    border: 1px solid #2A649D;
+}
+
+QPushButton[buttonRole="primary"]:hover {
+    background-color: #285F96;
+}
+
+QPushButton[buttonRole="primary"]:pressed {
+    background-color: #235381;
+}
+
+QPushButton[buttonRole="danger"] {
+    background-color: #C0392B;
+    color: #FFFFFF;
+    border: 1px solid #A93226;
+}
+
+QPushButton[buttonRole="danger"]:hover {
+    background-color: #AD3326;
+}
+
+QPushButton[buttonRole="danger"]:pressed {
+    background-color: #972D21;
+}
+
+QPushButton[buttonRole="success"] {
+    background-color: #2E7D4F;
+    color: #FFFFFF;
+    border: 1px solid #286D45;
+}
+
+QPushButton[buttonRole="success"]:hover {
+    background-color: #276A43;
+}
+
+QProgressBar {
+    background-color: #E9EEF4;
+    border: 1px solid #C7D0DB;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #2F6FAE;
+}
+
+QTabWidget::pane {
+    border: 1px solid #C7D0DB;
+    background-color: #FFFFFF;
+}
+
+QTabBar::tab {
+    background-color: #E9EEF4;
+    border: 1px solid #C7D0DB;
+    padding: 6px 12px;
+    margin-right: 2px;
+    color: #253649;
+}
+
+QTabBar::tab:selected {
+    background-color: #FFFFFF;
+    color: #2F6FAE;
+    border-bottom-color: #FFFFFF;
+}
+
+QStatusBar {
+    background-color: #E9EEF4;
+    border-top: 1px solid #C7D0DB;
+    color: #415467;
+}
+
+QMessageBox {
+    background-color: #F7F9FB;
+}
+
+QMessageBox QLabel {
+    color: #1F2A37;
+}
